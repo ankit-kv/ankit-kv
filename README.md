@@ -16,6 +16,9 @@ I’m pursuing my PhD at the **Indian Institute of Information Technology, Allah
 
 
 ## Selected publication
+**[U-Net-mamba: a resource-efficient CNN-vision mamba network to segment meibomian glands from infrared meibography images](https://link.springer.com/article/10.1007/s11760-026-05887-1)**
+**Ankit Kumar Verma**, Sakshi Agrawal, Ravi Shanker and Anjali Gautam
+Signal, Image and Video Processing 
 
 **[DualDiffSeg: Dual-head Diffusion Probabilistic Model for Meibomian Glands Segmentation](https://ieeexplore.ieee.org/abstract/document/11398980)**  
 **Ankit Kumar Verma** and Anjali Gautam  
