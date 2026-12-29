@@ -2,7 +2,7 @@
 
 **PhD Research Scholar · Department of Information Technology · IIIT Allahabad**
 
-[Research lab](https://imedia.iiita.ac.in/) · [IEEE publication](https://ieeexplore.ieee.org/abstract/document/11398980) · [LinkedIn](https://www.linkedin.com/in/ankit-kumar-verma-64160a232/) · [Email](mailto:rsi2024501@iiita.ac.in)
+[Research lab](https://imedia.iiita.ac.in/) · [LinkedIn](https://www.linkedin.com/in/ankit-kumar-verma-64160a232/) · [Email](mailto:rsi2024501@iiita.ac.in)
 
 I’m pursuing my PhD at the **Indian Institute of Information Technology, Allahabad**, under the supervision of **Dr. Anjali Gautam**. I’m part of the [Intelligent Medical and Document Image Analytics (iMeDIA) Lab](https://imedia.iiita.ac.in/), where I work on retinal image analysis.
 
